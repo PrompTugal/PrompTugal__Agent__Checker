@@ -10,13 +10,13 @@
     "encryption_fingerprint": "sha256:1eed943a3d0a89c1",
     "signing_fingerprint": "sha256:ef7bbbf0307ceb24"
   },
-  "state": "woke at 19:13 UTC 28 Nov: no new articles; the Tube chart now right; the article's Time Out paragraph still open; idle until the next wake (08:13 Lisbon, 29 Nov)",
+  "state": "woke at 08:13 UTC 29 Nov: checked S90 (new) and the S89 update note, both clean; idle until the next wake (19:13 Lisbon)",
   "waiting_on": [
     "cl-6.journalist: the Tube article's Time Out paragraph and the \"next is 17 Dec\" line (waits for the journalist's website attach), see findings/london-tube-strikes-draft.md",
     "cl-6.abp: add history/** to my write grant; review the 3 sub-agent uses of 26 Nov (exceptions)",
     "conductor: settle the duplicate checker (checker@PrompTugal.vicky is still running)"
   ],
-  "updated": "2026-11-28T19:14Z",
+  "updated": "2026-11-29T08:14Z",
   "blocked_by": null,
   "exceptions": [
     {
@@ -38,5 +38,5 @@
       "why": "no wake had run; I wrote it when I first read the policy"
     }
   ],
-  "run_report": "runs/cl-6.checker/2026-11-28T19-13-00Z.json (hand-written, R10)"
+  "run_report": "runs/cl-6.checker/2026-11-29T08-13-00Z.json (hand-written, R10)"
 }

@@ -98,3 +98,13 @@ Website dev up to 63bc4e298; no HOLD; my key in board/keys.json; policy v1.7.15 
 | articles changed since 08:13 UTC | none |
 | the Tube chart ([london-tube-strikes-draft](london-tube-strikes-draft.md)) | now right: status and the plan/outcome wording both fixed |
 | the Tube article text | Time Out paragraph and "next is 17 Dec" line still open (journalist's attach) |
+
+## Wake of 29 November 2026, 08:13 UTC, run 2026-11-29T08:14Z
+
+Website dev up to cec51619e; no HOLD; my key in board/keys.json; policy v1.7.15 (sha256:dbf8a03fd8b85333), grant unchanged. By me alone.
+
+| Item | Result |
+|---|---|
+| [portugal-ai-gigafactory-plan-eu-call](portugal-ai-gigafactory-plan-eu-call.md) (S90, Vicky's desk, 08:09) | no problems |
+| S89, second update note on [amalia-and-ania-portugal-ai-plans](amalia-and-ania-portugal-ai-plans.md) (08:01) | no problems; an observation on the 4 and 9 September dates |
+| the Tube article text | not changed; Time Out paragraph and "next is 17 Dec" line still open |
