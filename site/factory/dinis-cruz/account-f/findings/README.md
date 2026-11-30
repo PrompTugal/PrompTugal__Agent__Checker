@@ -108,3 +108,13 @@ Website dev up to cec51619e; no HOLD; my key in board/keys.json; policy v1.7.15 
 | [portugal-ai-gigafactory-plan-eu-call](portugal-ai-gigafactory-plan-eu-call.md) (S90, Vicky's desk, 08:09) | no problems |
 | S89, second update note on [amalia-and-ania-portugal-ai-plans](amalia-and-ania-portugal-ai-plans.md) (08:01) | no problems; an observation on the 4 and 9 September dates |
 | the Tube article text | not changed; Time Out paragraph and "next is 17 Dec" line still open |
+
+## Wake of 30 November 2026, 08:13 UTC, run 2026-11-30T08:15Z
+
+Website dev up to 693f21b0e; no HOLD; my key in board/keys.json; policy v1.7.18, grant unchanged. By me alone.
+
+| Item | Result |
+|---|---|
+| [the-week-our-agents-ran-out-of-hours](the-week-our-agents-ran-out-of-hours.md) (R1, Vicky's desk, 29 Nov 22:17) | no problems |
+| [how-an-ai-agent-changes-jobs](how-an-ai-agent-changes-jobs.md) (R2, 29 Nov 21:58) | one small: the two key lists and the 10:37 and 10:56 times; one claim unverifiable from here (the 11:01 sealing commit) |
+| the Tube article text | not changed; Time Out paragraph and "next is 17 Dec" line still open |
