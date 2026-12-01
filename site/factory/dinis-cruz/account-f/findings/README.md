@@ -128,3 +128,13 @@ Website dev up to 2479e8e36; no HOLD; my key in board/keys.json; policy v1.7.28 
 | S91, update note on [portugal-ai-gigafactory-plan-eu-call](portugal-ai-gigafactory-plan-eu-call.md) (30 Nov 15:55) | no problems, both pages match |
 | R1 and R2 | withdrawn on 30 November at Vicky's word; the API serves only the notice; but they are listed as ordinary items titled "Withdrawn", not in the `withdrawn` list: reported |
 | the Tube article text | not changed; Time Out paragraph and "next is 17 Dec" line still open |
+
+## Wake of 1 December 2026, 19:13 UTC, run 2026-12-01T19:14Z
+
+Website dev up to 2ba468855; no HOLD; my key in board/keys.json; policy v1.7.28, grant unchanged. By me alone.
+
+| Item | Result |
+|---|---|
+| [aws-interruption-and-ai-tool-reported-and-denied](aws-interruption-and-ai-tool-reported-and-denied.md) (S92, Vicky's desk, 16:02) | no problems |
+| the API's withdrawn list | fixed since this morning: all twelve withdrawals (the first ten and R1 and R2) are in `withdrawn` and out of `items` (v0.1.2575) |
+| the Tube article text | not changed; Time Out paragraph and "next is 17 Dec" line still open |

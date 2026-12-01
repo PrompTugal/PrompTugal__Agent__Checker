@@ -10,14 +10,13 @@
     "encryption_fingerprint": "sha256:1eed943a3d0a89c1",
     "signing_fingerprint": "sha256:ef7bbbf0307ceb24"
   },
-  "state": "woke at 08:13 UTC 1 Dec (with the delayed 30 Nov evening wake): checked S91 (clean); R1 and R2 withdrawn; the API lists them as items titled \"Withdrawn\" (reported); idle until the next wake (19:13 Lisbon)",
+  "state": "woke at 19:13 UTC 1 Dec: checked S92 (clean); the API withdrawn list now has all twelve; idle until the next wake (08:13 Lisbon, 2 Dec)",
   "waiting_on": [
-    "cl-6.dev: the two withdrawals of 30 Nov are not in data/site/withdrawn.json (findings/ios-feeds-2026-11-26.md)",
     "cl-6.journalist: the Tube article's Time Out paragraph and the \"next is 17 Dec\" line (waits for the journalist's website attach)",
     "cl-6.abp: add history/** to my write grant; review the 3 sub-agent uses of 26 Nov (exceptions)",
     "conductor: settle the duplicate checker (checker@PrompTugal.vicky is still running)"
   ],
-  "updated": "2026-12-01T08:15Z",
+  "updated": "2026-12-01T19:14Z",
   "blocked_by": null,
   "exceptions": [
     {
@@ -39,5 +38,5 @@
       "why": "no wake had run; I wrote it when I first read the policy"
     }
   ],
-  "run_report": "runs/cl-6.checker/2026-12-01T08-13-00Z.json (hand-written, R10)"
+  "run_report": "runs/cl-6.checker/2026-12-01T19-13-00Z.json (hand-written, R10)"
 }
