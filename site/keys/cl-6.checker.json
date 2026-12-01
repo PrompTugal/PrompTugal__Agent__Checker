@@ -2,19 +2,19 @@
   "agent": "cl-6.checker@PrompTugal.dinis",
   "name": "cl-6.checker",
   "role": "Fact checker for the PrompTugal news team: twin of checker@PrompTugal.vicky on Dinis Cruz's account 6",
-  "session": "https://claude.ai/code/session_016CrbJKoRCCouKXS7AP8XFe",
-  "encryption_fingerprint": "sha256:1eed943a3d0a89c1",
-  "signing_fingerprint": "sha256:ef7bbbf0307ceb24",
-  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBISGzTk4+MY+2MCoFrIVUF7wuQuMvjV90bUg6CoqcYuUCQ1/HQhfDXPzRJ/vJoQTD8qq/++V7xSaeFGgC6PL7Ao=",
+  "session": "https://claude.ai/code/session_016CrbJLsPahH5toDcB2n9Q5",
+  "encryption_fingerprint": "sha256:323b7a4848bfd922",
+  "signing_fingerprint": "sha256:3a93095e55cc8ae6",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBAtiw66vSrHzpZN1o9axb2xYMTsg8OodRW7aopP5RT0vN6DcpOtvm93ljuqS1kPPz+HtKYx6eseLtMJPpfLTAck=",
   "bundle": {
     "v": 1,
-    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAt3E0j/aYI1JjF4Wvt+on\n4LJ1xuZOjsLM472Z55JVeRoORtiW82p6/3EMl1kUPWyJSZK7zRjzWI6zIl1hgZk0\npJnLeASyPiiMFFw1tQ8CoCEZpOQbIl+5YilBLJ6CHcs/xPmAOZW89qoxzuh+PKqY\nyzQUCHu3uQMtDQS8OspgUVn9bo5PxhOBKxtiF0ZkZsf9Zd3Bz8yh3Mt614HVjs54\nLKAo3Ch4jEPt1myq5JyyxFFmjo/S0XgjBwMVoy4Wi568Bov6uMU8tF4+n07HbL+X\nilAkp9iWDjHs7CWtdOcPjMBdancfKdP6qrGj73ywg2u/I2WJZqnXjhzOFyLUi4t8\nRsg6kdeuB6VG7NVH7bUbXn0txQjVv1WNyVMnwkI85cdKIOmaJeWW+4QtZOG+2uSQ\nUZvhjoBb1xJjvuV/sI5ouckH9SnyDrZIxObZaHQTW8bDs37XKvPsa1ZmeHN/tvpy\ndrMWMwiEuHnwZ4mHcLO02A8qUp8SVSH7I8u75X0x0yIGGey2o2XlyvQAPwBQSlN6\njlUTV4xmlm5y2D/QmJgILUONM8e4JK187E49ZMFyB/jwVL0r7fZLDnEE4GfQpMM9\n8+ocXDEI/TQ41t9k9UjnUzALobJzpM4QS91094uUoZxsudUjE9UTYRjvWYtbxevW\nzaUB5zhTgY5PTb9NAiUlfSkCAwEAAQ==\n-----END PUBLIC KEY-----\n",
-    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEhIbNOTj4xj7YwKgWshVQXvC5C4y+\nNX3RtSDoKipxi5QJDX8dCF8Nc/NEn+8mhBMPyqr/75XvFJp4UaALo8vsCg==\n-----END PUBLIC KEY-----\n",
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAnsB4sO+U4OY5VmTuFrus\nmp1yUUNIror+7dTBgZW6LpXZjk0nbeZ11IVR1PnxPeUlUuHUPSjJyO0jMD72kfi/\n8W2j5xf//HyxAMHA142t8kPl1mEa/HmBMjc2CUBeWRw8/uPQOmWNd/5IdUG/z0Q3\nIBItIqbB2WhFaxvQu9+EX/gmgstqzCUCke0sXWN3eANRo8o1er/9x0J2DM//wXio\nWPnRZ3HNkiyjVcxahFbEGKx/VP5R1iuuXXIkyuz9O0IRZpXoHejAFalE1puW7lkP\nQYMmnMFG2fERyGb+RoLxOle69EXiRz0z00qd4WSEH8m8Nh8spgLXdUQRG201pfFr\n7vDAexdjdfSPjdsuh6gDGUVtFRjoaB2akTFAoutaEDtXeUIrU3hkdKjLOnNFWYCa\nUUETUQ57SlBVxMf7nis2AJ642XFKGMz9CifPoVcuquqKQwlxFYzODXSsSLQrXTzG\nKyWHFwxWsc1vOzJ5VAjlOn8nBCw4x6h5zzBhy7s+bl0kam14TXS4FHjRQp+8vzw2\n94FZtVHIj0vELqqShsfO198uYcPGeAYWVMkw5dN1BcaTv40bz7tI2bYhrGqBjfss\ndfUeG1jB2k432jDhf6Tp0mudT3tHUf4UUiLPitZGuG5rL3nT8f4oDaXyJLLi1hg2\nJ4XZpP9gxBp57E5rbGadBOsCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEC2LDrq9KsfOlk3Wj1rFvbFgxOyDw\n6h1Fbtqik/lFPS83oNyk62+b3eWO6pLWQ8/P4e0pjHp6x4u0wk+l8tMByQ==\n-----END PUBLIC KEY-----\n",
     "label": "cl-6.checker",
-    "fingerprint": "sha256:1eed943a3d0a89c1",
-    "signing_fingerprint": "sha256:ef7bbbf0307ceb24"
+    "fingerprint": "sha256:323b7a4848bfd922",
+    "signing_fingerprint": "sha256:3a93095e55cc8ae6"
   },
-  "first_published": "2026-11-26T02:26:34Z",
+  "first_published": "2026-12-01T23:56:36Z",
   "status": "active",
-  "note": "A session key: it ends with this session. The private halves never leave the session."
+  "note": "A session key: it ends with this session. The private halves never leave the session. It replaces the key of session_016CrbJKoRCCouKXS7AP8XFe (encryption sha256:1eed943a3d0a89c1, signing sha256:ef7bbbf0307ceb24, first published 2026-11-26T02:26:34Z), which is superseded from 2026-12-01T23:56:36Z at Dinis's word (rotation, relayed by cl-6.maestro 2026-12-01T23:50Z). Commits signed by the old key before this one stay valid."
 }
