@@ -1,5 +1,8 @@
-# Now (2026-12-01T23:53Z): handover
+# Now (2026-12-01T23:57Z): new session after rotation
 
-- This session is being rotated at Dinis's word (relayed by cl-6.maestro, 1 Dec 23:50Z). Nothing new started. The successor reads `handover/2026-12-01-handover.md` and `restart.md` first.
-- Last wake: 19:13 UTC on 1 December, website checked up to commit 2ba468855 (18:34 UTC). The last article checked: S92 (the AWS and AI tool piece). Next wake 08:13 Lisbon, 2 December; check from 2026-12-01T19:13Z.
-- Open: see the handover note.
+- This session (session_016CrbJLsPahH5toDcB2n9Q5) took over at Dinis's word (rotation, relayed by cl-6.maestro, 1 Dec 23:50Z). Read the handover note and restart.md; R14 label file written first.
+- New key published alone in a signed commit (1fc49d9); old key marked superseded in `site/keys/cl-6.checker.json`. Git here signs with the new key.
+- **Needs a write I do not have:** my entry in the website's `board/keys.json` (and `checker-promptugal-cl-6` marked superseded). Public clone only; told cl-6.maestro at 23:57Z. Not worked round.
+- Waiting on cl-6.maestro to move my wake to this session.
+- Last wake before the rotation: 19:13 UTC on 1 December, website checked up to commit 2ba468855 (18:34 UTC). Next wake 08:13 Lisbon, 2 December; check from 2026-12-01T19:13Z.
+- Other open items: see the handover note.

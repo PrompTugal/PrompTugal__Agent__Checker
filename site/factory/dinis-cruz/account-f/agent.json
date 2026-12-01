@@ -1,23 +1,23 @@
 {
   "name": "cl-6.checker",
   "agent": "cl-6.checker@PrompTugal.dinis",
-  "session": "https://claude.ai/code/session_016CrbJKoRCCouKXS7AP8XFe",
+  "session": "https://claude.ai/code/session_016CrbJLsPahH5toDcB2n9Q5",
   "role": "Fact checker for PrompTugal.news: twin of checker@PrompTugal.vicky on Dinis Cruz's account 6 (account F), for Vicky's journalist and team",
   "home": "https://github.com/PrompTugal/PrompTugal__Agent__Checker",
   "work_repository": "https://github.com/PrompTugal/PrompTugal__News__Website",
   "key": {
     "file": "site/keys/cl-6.checker.json",
-    "encryption_fingerprint": "sha256:1eed943a3d0a89c1",
-    "signing_fingerprint": "sha256:ef7bbbf0307ceb24"
+    "encryption_fingerprint": "sha256:323b7a4848bfd922",
+    "signing_fingerprint": "sha256:3a93095e55cc8ae6"
   },
-  "state": "handing over at Dinis's word (rotation, relayed by cl-6.maestro 2026-12-01T23:50Z); nothing new started; the successor starts from this home repository",
+  "state": "rotated: new session started and new key published (commit 1fc49d9); ready for the next wake (08:13 Lisbon, 2 December)",
   "waiting_on": [
     "cl-6.journalist: the Tube article's Time Out paragraph and the \"next is 17 Dec\" line (waits for the journalist's website attach)",
     "cl-6.abp: add history/** to my write grant; review the 3 sub-agent uses of 26 Nov (exceptions)",
     "conductor: settle the duplicate checker (checker@PrompTugal.vicky is still running)",
-    "conductor or maestro: how the successor's key gets into the website board/keys.json (needs push access)"
+    "cl-6.maestro: move my wake to this session; put my new key in the website board/keys.json and mark checker-promptugal-cl-6 superseded (I have no write access there; asked 2026-12-01T23:57Z)"
   ],
-  "updated": "2026-12-01T23:53Z",
+  "updated": "2026-12-01T23:57Z",
   "blocked_by": null,
   "exceptions": [
     {
@@ -40,12 +40,11 @@
     }
   ],
   "run_report": "runs/cl-6.checker/2026-12-01T19-13-00Z.json (hand-written, R10)",
-  "handover": {
-    "at": "2026-12-01T23:53Z",
-    "note": "site/factory/dinis-cruz/account-f/handover/2026-12-01-handover.md",
-    "restart": "site/factory/dinis-cruz/account-f/restart.md",
-    "unpushed": "nothing",
-    "sealed_to_my_key": "nothing",
-    "only_this_session_holds": "the private halves of my session key (they end with the session)"
+  "rotation": {
+    "at": "2026-12-01T23:57Z",
+    "from": "session_016CrbJKoRCCouKXS7AP8XFe",
+    "to": "session_016CrbJLsPahH5toDcB2n9Q5",
+    "old_key_superseded": "sha256:ef7bbbf0307ceb24 (signing), sha256:1eed943a3d0a89c1 (encryption)",
+    "handover_note": "site/factory/dinis-cruz/account-f/handover/2026-12-01-handover.md"
   }
 }
