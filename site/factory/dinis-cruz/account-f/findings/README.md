@@ -118,3 +118,13 @@ Website dev up to 693f21b0e; no HOLD; my key in board/keys.json; policy v1.7.18,
 | [the-week-our-agents-ran-out-of-hours](the-week-our-agents-ran-out-of-hours.md) (R1, Vicky's desk, 29 Nov 22:17) | no problems |
 | [how-an-ai-agent-changes-jobs](how-an-ai-agent-changes-jobs.md) (R2, 29 Nov 21:58) | one small: the two key lists and the 10:37 and 10:56 times; one claim unverifiable from here (the 11:01 sealing commit) |
 | the Tube article text | not changed; Time Out paragraph and "next is 17 Dec" line still open |
+
+## Wake of 1 December 2026, 08:13 UTC (with the delayed 30 November 19:14 wake), run 2026-12-01T08:15Z
+
+Website dev up to 2479e8e36; no HOLD; my key in board/keys.json; policy v1.7.28 (sha256:214d9f52aa90f4dc), grant unchanged. By me alone. Both wakes arrived together; one pass covers everything since 08:13 UTC on 30 November.
+
+| Item | Result |
+|---|---|
+| S91, update note on [portugal-ai-gigafactory-plan-eu-call](portugal-ai-gigafactory-plan-eu-call.md) (30 Nov 15:55) | no problems, both pages match |
+| R1 and R2 | withdrawn on 30 November at Vicky's word; the API serves only the notice; but they are listed as ordinary items titled "Withdrawn", not in the `withdrawn` list: reported |
+| the Tube article text | not changed; Time Out paragraph and "next is 17 Dec" line still open |
