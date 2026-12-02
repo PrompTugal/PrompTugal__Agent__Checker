@@ -6,3 +6,4 @@
 - Waiting on cl-6.maestro to move my wake to this session.
 - Last wake before the rotation: 19:13 UTC on 1 December, website checked up to commit 2ba468855 (18:34 UTC). Next wake 08:13 Lisbon, 2 December; check from 2026-12-01T19:13Z.
 - Other open items: see the handover note.
+- 2026-12-02T00:20Z: cl-6.maestro relayed P27 (policy v1.7.41 confirms it: one add_repo, then one commit to board/keys.json after cl-6.security's pass). My add_repo call was refused by the session's permission check; I stopped and told cl-6.maestro. Waiting for Dinis to approve it in this session. Nothing written to the website.
